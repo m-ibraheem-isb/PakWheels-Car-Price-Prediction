@@ -1,0 +1,37 @@
+{
+  "raw_rows": 529,
+  "cleaned_rows": 529,
+  "train_rows": 423,
+  "test_rows": 106,
+  "input_features": 107,
+  "initial_mse": 3850.121745047477,
+  "final_mse": 633.7256330105442,
+  "rmse_lakh": 15.495678566174188,
+  "rmse_pkr": 1549567.8566174188,
+  "r2": 0.6320819332335783,
+  "baseline_rmse_lakh": 26.63667393469275,
+  "correlations": {
+    "year": 0.28760316062564945,
+    "car_age": -0.28760316062564995,
+    "mileage": -0.2624322188554755,
+    "engine_cc": 0.5860009778326667
+  },
+  "model_lines": [
+    {
+      "model": "Toyota Corolla",
+      "rows": 48,
+      "slope_lakh_per_km": -9.246144546001265e-05
+    },
+    {
+      "model": "Honda Civic",
+      "rows": 33,
+      "slope_lakh_per_km": -0.0003104889095301984
+    },
+    {
+      "model": "Honda City",
+      "rows": 28,
+      "slope_lakh_per_km": -0.00012955974493654245
+    }
+  ],
+  "negative_predictions": 6
+}
